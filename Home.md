@@ -25,3 +25,4 @@ Read through this page a few times, familiarize yourself with the terminology me
 * *The Relationship Cure*, Gottman Institute
 * *The Science of Trust*, Gottman Institute
 * *Anger: The Misunderstood Emotion*, Carol Tavris
+* Additional links provided throughout as footnotes.
