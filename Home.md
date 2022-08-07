@@ -8,7 +8,7 @@ Below is a set of "roles" just to give names to certain perspectives and to avoi
 
 The guide is broken up into a few sections.
 
-The first section, [Constraints](1.-Constraint), is a collection of things to _**definitely not do**_. This is placed so early in the guide because doing these will actually make things worse. If you value the relationship, avoid these as much as you can, and take accountability quickly when you falter. You can think of these like boundaries that just about everyone has. Avoid crossing these boundaries throughout the entire process.
+The first section, [Constraints](1.-Constraint), is a collection of things to _**definitely not do**_. This is placed first in the guide because doing these will actually make things worse. If you value the relationship, avoid these as much as you can, and take accountability quickly when you falter. You can think of these like boundaries that just about everyone has. Avoid crossing these boundaries throughout the entire process.
 
 The second section is the [Apologies](2.-Apologies) page, which is a step-by-step guide, and checklist of what both parties should do.
 
