@@ -24,7 +24,7 @@ If this sounds hard or uncomfortable, it's because that's what accountability fe
 
 The exact order after the first three isn't super important.
 
-### 1. Empathy
+### 1. [Empathy](2.-Terminology#empathy)
 
 The Speaker needs to convey their emotional experience to the Listener, and the Listener needs to ask questions with the goal of sharing that emotional experience themselves. The Listener needs to put themselves in the Speaker's shoes to feel what they felt.
 
