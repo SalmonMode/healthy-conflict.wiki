@@ -21,6 +21,8 @@ Read through this page a few times, familiarize yourself with the terminology me
 * **Bidder:** Person who is making some bid (attempt) to connect with another
 * **Respondent:** Person who the Bidder is trying to connect with
 
+### Get started
+
 Click here to go to the [Constraints](1.-Constraints) page.
 
 #### Sources:
