@@ -25,7 +25,7 @@ There is also a section containing [extra tools](5.-Additional-Tools) anyone can
 
 ### A special note for "Listeners"
 
-The key to happy relationships of all sorts is in handling conflict well, and this guide aims to show how to go about it. If you've been sent here, it means the Speaker values the relationship and wants to do this right.
+The key to happy relationships of all sorts is in handling conflict well, and this guide aims to show how to go about it. If you've been sent here, it means the Speaker was hurt, but values the relationship and wants to do this right. It also means they understand they shouldn't go on the attack when you lower your defenses to take accountability.
 
 Apologies aren't easy to give, and neither is asking for one. This guide is meant to place restrictions on both parties, as well as provide a path towards real conflict resolution (and not just suppression). The methods laid out here may seem excessive, but they're largely based on research from the Gottman Institute (sources below).
 
