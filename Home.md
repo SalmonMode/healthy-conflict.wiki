@@ -14,6 +14,8 @@ The second section is the [Apologies](2.-Apologies) page, which is a step-by-ste
 
 Read through the [Constraints](1.-Constraints) page a few times, familiarize yourself with the terminology mentioned there, and then proceed to the [Apologies](2.-Apologies) page to begin. Feel free to read ahead to know what to expect and mentally prepare.
 
+There is also a section for [extra tools](5.-Extra-Tools) that may come in handy during the conflict to help both people stay in control and react more constructively to their emotions.
+
 ### Roles
 
 * **Speaker:** Person who was hurt
