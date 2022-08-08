@@ -33,7 +33,7 @@ It can be uncomfortable and even scary taking accountability for something. If s
 
 We may even tell ourselves that we wouldn't have been hurt if we were in their shoes. But even if that were true, what's significant to us, isn't necessarily what's significant to others, and we have no place telling others whether they should or shouldn't have been hurt by something. Especially if it fits the narrative we'd prefer.
 
-It's easy to deny responsibility and come up with [excuses](4.-Constraint-Explanations#no-explaining-excuses-or-defensiveness) for ourselves, but this fosters guilt within us and further harms the other person and the relationship itself. Nothing of importance is lost when we take accountability for how we hurt a friend or a loved one. Embrace the guide and you can both come out on top.
+It's easy to deny responsibility and come up with [excuses](4.-Constraint-Explanations#no-explaining-excuses-or-defensiveness) for ourselves, but this fosters guilt within us and further harms the other person and the relationship itself. Nothing of importance is lost when we take accountability for how we hurt a friend or a loved one, and quite a lot to lose if we don't. Embrace the guide and you can both come out on top.
 
 ### Get started
 
