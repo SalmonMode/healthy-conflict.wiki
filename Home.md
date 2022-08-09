@@ -29,11 +29,13 @@ When actually going through the process, it can't hurt to take things _very_ slo
 
 ### A special note for "Listeners"
 
-It can feel wrong to apologize for harm we didn't intend to cause, because we don't want to believe we're bad people<sup>[1]</sup>. But intentions don't have much influence over the harm we do to others, and defensiveness doesn't help anyone (in fact, it's quite [harmful](3.-Terminology#defensive-responses)). But signing up for a relationship of any type means agreeing to be [accountable](3.-Terminology#accountability) for whenever we do cause harm (through our action or inaction).
+Signing up for a relationship (be it friendship, romantic relationship, etc) means agreeing to be [accountable](3.-Terminology#accountability) for whenever we do cause harm (through our action or inaction).
+
+It can feel "wrong" to apologize for harm we didn't intend to cause, because we don't want to believe we're bad people<sup>[1]</sup>. But intentions don't have much influence over the harm we do to others, and defensiveness doesn't help anyone (in fact, it's quite [harmful](3.-Terminology#defensive-responses)). 
 
 We may try to tell ourselves that we wouldn't have been hurt if we were in their shoes. But even if that were true, what's significant to us, isn't necessarily what's significant to them, and we have no place telling others whether they should or shouldn't have been hurt by something.
 
-Even if we have a really good "[excuse](4.-Constraint-Explanations#no-explaining-excuses-or-defensiveness)", nothing of importance is lost when we take accountability for how we hurt a friend or a loved one, but we stand to lose quite a lot if we don't. Embrace the guide and you can both come out on top. You may even find that the feeling of guilt just melts away afterwards.
+Even if we have a really good "[excuse](4.-Constraint-Explanations#no-explaining-excuses-or-defensiveness)", nothing of importance is lost when we take accountability for how we hurt a friend or a loved one (in fact, it usually brings us closer), but we stand to lose quite a lot if we don't. Embrace the guide and you can both come out on top. You may even find that the feeling of guilt just melts away afterwards.
 
 ### Get started
 
