@@ -33,7 +33,7 @@ It can feel wrong to apologize for harm we didn't intend to cause, because we do
 
 We may try to tell ourselves that we wouldn't have been hurt if we were in their shoes. But even if that were true, what's significant to us, isn't necessarily what's significant to them, and we have no place telling others whether they should or shouldn't have been hurt by something.
 
-Even if we have a really good "[excuse](4.-Constraint-Explanations#no-explaining-excuses-or-defensiveness)", nothing of importance is lost when we take accountability for how we hurt a friend or a loved one, but we stand to lose quite a lot if we don't. Embrace the guide and you can both come out on top.
+Even if we have a really good "[excuse](4.-Constraint-Explanations#no-explaining-excuses-or-defensiveness)", nothing of importance is lost when we take accountability for how we hurt a friend or a loved one, but we stand to lose quite a lot if we don't. Embrace the guide and you can both come out on top. You may even find that the feeling of guilt just melts away afterwards.
 
 ### Get started
 
