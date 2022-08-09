@@ -4,9 +4,18 @@ This guide is meant to provide a blueprint, based largely on Gottman Institute r
 
 ## How to read the guide
 
-Below is a set of "roles" just to give names to certain perspectives and to avoid confusing sentence structures.
+First, just to avoid confusion, let's define some perspectives and give them names.
 
-The guide is broken up into a few sections.
+### Roles
+
+* **Speaker:** Person who was hurt
+* **Listener:** Person who hurt the Speaker
+* **Bidder:** Person who is making some bid (attempt) to connect with another
+* **Respondent:** Person who the Bidder is trying to connect with
+
+These will come in handy throughout the guide.
+
+Next, let's go over the sections the guide is broken out into.
 
 The first section, [Constraints](1.-Constraints), is a collection of things to _**definitely not do**_. These can make things worse quite easily, so be sure to familiarize yourself with them.
 
@@ -15,13 +24,6 @@ The second section is the [Apologies](2.-Apologies) page, which is a step-by-ste
 Read through the [Constraints](1.-Constraints) page a few times, familiarize yourself with the terminology mentioned there, and then proceed to the [Apologies](2.-Apologies) page to begin. Feel free to read ahead to know what to expect and mentally prepare.
 
 There is also a section containing [extra tools](5.-Additional-Tools) anyone can user throughout the entire process that may come in handy during the conflict to help both people stay in control and react more constructively to their emotions.
-
-### Roles
-
-* **Speaker:** Person who was hurt
-* **Listener:** Person who hurt the Speaker
-* **Bidder:** Person who is making some bid (attempt) to connect with another
-* **Respondent:** Person who the Bidder is trying to connect with
 
 ### A special note for "Listeners"
 
