@@ -21,9 +21,11 @@ The first section, [Constraints](1.-Constraints), is a collection of things to _
 
 The second section is the [Apologies](2.-Apologies) page, which is a step-by-step guide on how to give a sincere apology. Go here to figure out what to say that'll give the Listener the best shot at forgiveness from the Speaker.
 
-Read through the [Constraints](1.-Constraints) page a few times, familiarize yourself with the terminology mentioned there, and then proceed to the [Apologies](2.-Apologies) page to begin. Feel free to read ahead to know what to expect and mentally prepare.
+Read through the [Constraints](1.-Constraints) page a few times, familiarize yourself with the terminology mentioned there and to take note of what not to do (and what to do instead). Then proceed to the [Apologies](2.-Apologies) page to get an idea of how to navigate the apology process and to mentally prepare.
 
 There is also a section containing [extra tools](5.-Additional-Tools) anyone can user throughout the entire process that may come in handy during the conflict to help both people stay in control and react more constructively to their emotions.
+
+When actually going through the process, it can't hurt to take things _very_ slowly and carefully, checking back with this guide regularly to make sure things are going well, and to identify when to correct course.
 
 ### A special note for "Listeners"
 
