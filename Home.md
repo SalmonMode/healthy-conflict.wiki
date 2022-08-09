@@ -19,7 +19,7 @@ The second section is the [Apologies](2.-Apologies) page, which is a step-by-ste
 
 Read through the [Constraints](1.-Constraints) page a few times, familiarize yourself with the terminology mentioned there and to take note of what not to do (and what to do instead). Then proceed to the [Apologies](2.-Apologies) page to get an idea of how to navigate the apology process and to mentally prepare.
 
-There is also a section containing [extra tools](5.-Additional-Tools) anyone can user throughout the entire process that may come in handy during the conflict to help both people stay in control, react more constructively to their emotions, and get their individual needs met.
+There is also a section containing [extra tips](5.-Additional-Tips) anyone can user throughout the entire process that may come in handy during the conflict to help both people stay in control, react more constructively to their emotions, and get their individual needs met.
 
 When actually going through the process, go slowly and carefully. Reference back to this guide regularly to make sure things are going well, and to identify when to correct course.
 
