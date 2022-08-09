@@ -43,6 +43,6 @@ Click here to go to the [Constraints](1.-Constraints) page.
 * *The Relationship Cure*, Gottman Institute
 * *The Science of Trust*, Gottman Institute
 * *Anger: The Misunderstood Emotion*, Carol Tavris
-* Additional links provided throughout as footnotes.
+* Additional links provided throughout.
 
 [1]: https://www.psychologytoday.com/intl/blog/passion/202208/the-surprising-and-transformative-truth-about-defensiveness
