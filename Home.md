@@ -1,4 +1,6 @@
-Healthy relationships of all types are no strangers to conflict. They just do it in a healthy way.
+To have a healthy relationship of any type (platonic, romantic, etc), we need to be able to hold each other accountable. But that won't last long if we can't do it in a healthy way.
+
+This guide is meant to provide a blueprint, based largely on Gottman Institute research, for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but helps make sure everyone wins and can know what to expect from each other. 
 
 ## How to read the guide
 
@@ -23,15 +25,11 @@ There is also a section containing [extra tools](5.-Additional-Tools) anyone can
 
 ### A special note for "Listeners"
 
-The key to happy relationships of all sorts is in handling conflict well, and this guide aims to show how to go about it. If you've been sent here, it means the Speaker was hurt, but values the relationship and wants to do this right. It also means they understand they shouldn't go on the attack when you lower your defenses to take accountability.
+It can feel wrong to apologize for harm we didn't intend to cause, because we don't want to believe we're bad people<sup>[1]</sup>. But intentions don't have much influence over the harm we do to others, and defensiveness doesn't help anyone (in fact, it's quite [harmful](3.-Terminology#defensive-responses)). But signing up for a relationship of any type means agreeing to be [accountable](3.-Terminology#accountability) for whenever we do cause harm (through our action or inaction).
 
-Apologies aren't easy to give, and neither is asking for one. This guide is meant to place restrictions on both parties, as well as provide a path towards real conflict resolution (and not just suppression). The methods laid out here may seem excessive, but they're largely based on research from the Gottman Institute (sources below).
+We may try to tell ourselves that we wouldn't have been hurt if we were in their shoes. But even if that were true, what's significant to us, isn't necessarily what's significant to them, and we have no place telling others whether they should or shouldn't have been hurt by something.
 
-It can be uncomfortable and even scary taking accountability for something. If so, that's the feeling of defensiveness cropping up, and means that deep down, we know the other person is right, but we don't want to confirm our fears about how we judge our own character<sup>[1]</sup>.
-
-We may even tell ourselves that we wouldn't have been hurt if we were in their shoes. But even if that were true, what's significant to us, isn't necessarily what's significant to others, and we have no place telling others whether they should or shouldn't have been hurt by something. Especially if it fits the narrative we'd prefer.
-
-It's easy to deny responsibility and come up with [excuses](4.-Constraint-Explanations#no-explaining-excuses-or-defensiveness) for ourselves, but this fosters guilt within us and further harms the other person and the relationship itself. Nothing of importance is lost when we take accountability for how we hurt a friend or a loved one, and quite a lot to lose if we don't. Embrace the guide and you can both come out on top.
+Even if we have a really good "[excuse](4.-Constraint-Explanations#no-explaining-excuses-or-defensiveness)", nothing of importance is lost when we take accountability for how we hurt a friend or a loved one, and quite a lot to lose if we don't. Embrace the guide and you can both come out on top.
 
 ### Get started
 
