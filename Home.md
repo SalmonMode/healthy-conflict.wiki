@@ -4,28 +4,24 @@ This guide is meant to provide a blueprint, based largely on Gottman Institute r
 
 ## How to read the guide
 
-First, just to avoid confusion, let's define some perspectives and give them names.
+First, just to avoid confusion, there's two key roles to note.
 
 ### Roles
 
 * **Speaker:** Person who was hurt
 * **Listener:** Person who hurt the Speaker
-* **Bidder:** Person who is making some bid (attempt) to connect with another
-* **Respondent:** Person who the Bidder is trying to connect with
 
-These will come in handy throughout the guide.
+Keep these in mind as you explore the sections of the guide.
 
-Next, let's go over the sections the guide is broken out into.
+The first section, [Constraints](1.-Constraints), is a collection of things to _**definitely not do**_. These are common things that are done which hurt any efforts to repair, and usually result in the other person being hurt even more. It can be helpful to have a list of things to point to so we can identify what behaviors are actually hurting us.
 
-The first section, [Constraints](1.-Constraints), is a collection of things to _**definitely not do**_. These can make things worse quite easily, so be sure to familiarize yourself with them.
-
-The second section is the [Apologies](2.-Apologies) page, which is a step-by-step guide on how to give a sincere apology. Go here to figure out what to say that'll give the Listener the best shot at forgiveness from the Speaker.
+The second section is the [Apologies](2.-Apologies) page, which is a step-by-step guide on how to give a sincere apology. Go here to figure out what to say that'll give the Listener the best shot at forgiveness from the Speaker. This section exists to let the Listener know what they need to provide, and also helps the Speaker identify what might be missing from an apology that they aren't feeling good about.
 
 Read through the [Constraints](1.-Constraints) page a few times, familiarize yourself with the terminology mentioned there and to take note of what not to do (and what to do instead). Then proceed to the [Apologies](2.-Apologies) page to get an idea of how to navigate the apology process and to mentally prepare.
 
-There is also a section containing [extra tools](5.-Additional-Tools) anyone can user throughout the entire process that may come in handy during the conflict to help both people stay in control and react more constructively to their emotions.
+There is also a section containing [extra tools](5.-Additional-Tools) anyone can user throughout the entire process that may come in handy during the conflict to help both people stay in control, react more constructively to their emotions, and get their individual needs met.
 
-When actually going through the process, it can't hurt to take things _very_ slowly and carefully, checking back with this guide regularly to make sure things are going well, and to identify when to correct course.
+When actually going through the process, go slowly and carefully. Reference back to this guide regularly to make sure things are going well, and to identify when to correct course.
 
 ### A special note for "Listeners"
 
