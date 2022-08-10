@@ -29,13 +29,13 @@ Signing up for a relationship (be it friendship, romantic relationship, etc) mea
 
 We often don't want to apologize for harm we didn't intend to cause, because that would mean we made a mistake, were careless, or acted selfishly. We don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>. But think of the last time someone hurt you. They probably weren't intending you hurt you. But their intentions, just like our own, doesn't have much influence over the harm done, and defensiveness doesn't help anyone (in fact, it's quite [harmful]).
 
-We may feel angry, but too often that anger is just an excuse to help us carry out a decision we already made. And if we let that anger dictate our behavior, we'd likely be doing damage where none is necessary.
+We may feel angry, but too often that anger is just an excuse to help us carry out a decision we already made. And if left uncontrolled, it will do more damage.
 
 We may try to tell ourselves that we wouldn't have been hurt if we were in their shoes. But even if that were true, what's significant to us, isn't necessarily what's significant to them, and we have no place telling others whether they should or shouldn't have been hurt by something.
 
-It doesn't help anyone to try and justify our behavior. Nothing of importance is lost when we take accountability for how we hurt a friend or a loved one and doing so is not only beneficial to the Speaker, but also the Listener<sup>[2]</sup>.
+It doesn't help anyone to try and justify our behavior. Nothing of importance is lost when we take accountability, and it's not only beneficial to the Speaker, but also the Listener<sup>[2]</sup>.
 
-Apologizing means being vulnerable, so it's likely there will be fear and anxiety. Leverage this guide so that you can know how to stay safe while giving an apology.  
+Apologizing means being vulnerable, so there'll likely be fear and anxiety. But that's what we signed up for. Leverage this guide so that you can know how to stay safe while giving an apology.  
 
 ### Get started
 
