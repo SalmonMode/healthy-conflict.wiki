@@ -48,7 +48,7 @@ Click here to go to the [Constraints] page.
 * Additional links provided throughout.
 
 [1]: https://bit.ly/3A9t4xs
-[2]: https://bit.ly/3QAy4jQ
+[2]: https://bit.ly/3QAy4jR
 [apologies]: https://bit.ly/3P9zAIB
 [constraints]: https://bit.ly/3QhNj1m
 [extra tips]: https://bit.ly/3Qdk53D
