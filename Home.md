@@ -48,6 +48,7 @@ Click here to go to the [Constraints](1.-Constraints) page.
 [1]: https://bit.ly/3A9t4xs
 [apologies]: https://bit.ly/3P9zAIB
 [constraints]: https://bit.ly/3QhNj1m
+[constraints]: https://bit.ly/3QhNj1m
 [extra tips]: https://bit.ly/3Qdk53D
 [accountable]: https://bit.ly/3BXoS58
 [harmful]: https://bit.ly/3PggNvc
