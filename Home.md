@@ -15,9 +15,9 @@ Keep these in mind as you explore the sections of the guide.
 
 The first section, [Constraints](1.-Constraints), is a collection of things to _**definitely not do**_. These are common things which hurt any efforts to repair, and usually result in the other person being hurt even more. It can be helpful to have a list of things to point to so we can identify what behaviors are actually hurting us.
 
-The second section is the [Apologies](2.-Apologies) page, which is a step-by-step guide on how to give a sincere apology. Go here to figure out what to say that'll give the Listener the best shot at forgiveness from the Speaker. This section exists to let the Listener know what they need to provide, and also helps the Speaker identify what might be missing from an apology that they aren't feeling good about.
+The second section is the [Apologies] page, which is a step-by-step guide on how to give a sincere apology. Go here to figure out what to say that'll give the Listener the best shot at forgiveness from the Speaker. This section exists to let the Listener know what they need to provide, and also helps the Speaker identify what might be missing from an apology that they aren't feeling good about.
 
-Read through the [Constraints](1.-Constraints) page a few times, familiarize yourself with the terminology mentioned there and to take note of what not to do (and what to do instead). Then proceed to the [Apologies](2.-Apologies) page to get an idea of how to navigate the apology process and to mentally prepare.
+Read through the [Constraints](1.-Constraints) page a few times, familiarize yourself with the terminology mentioned there and to take note of what not to do (and what to do instead). Then proceed to the [Apologies] page to get an idea of how to navigate the apology process and to mentally prepare.
 
 There is also a section containing [extra tips](5.-Additional-Tips) anyone can user throughout the entire process that may come in handy during the conflict to help both people stay in control, react more constructively to their emotions, and get their individual needs met.
 
@@ -46,3 +46,4 @@ Click here to go to the [Constraints](1.-Constraints) page.
 * Additional links provided throughout.
 
 [1]: https://bit.ly/3A9t4xs
+[Apologies]: 2.-Apologies
