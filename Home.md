@@ -1,6 +1,6 @@
 To have a healthy relationship of any type (platonic, romantic, etc), we need to be able to hold each other accountable. But that won't last long if we can't do it in a healthy way.
 
-This guide is meant to provide a blueprint, based largely on Gottman Institute research, for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but helps make sure everyone wins and can know what to expect from each other. 
+Much of the guide is lifted directly from the books mentioned below, and is based around Gottman Institute research. It's meant to provide a blueprint for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but helps make sure everyone wins and can know what to expect from each other. 
 
 ## How to read the guide
 
@@ -38,8 +38,8 @@ Even if we have a really good "[excuse](4.-Constraint-Explanations#user-content-
 Click here to go to the [Constraints](1.-Constraints) page.
 
 #### Sources:
-* *The Relationship Cure*, Gottman Institute
-* *The Science of Trust*, Gottman Institute
+* *The Relationship Cure*, John Gottman, Gottman Institute
+* *The Science of Trust*, John Gottman, Gottman Institute
 * *Anger: The Misunderstood Emotion*, Carol Tavris
 * Additional links provided throughout.
 
