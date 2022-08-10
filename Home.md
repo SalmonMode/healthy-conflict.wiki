@@ -37,7 +37,7 @@ Even if we have a really good "[excuse]", nothing of importance is lost when we 
 
 ### Get started
 
-Click here to go to the [Constraints](1.-Constraints) page.
+Click here to go to the [Constraints] page.
 
 #### Sources:
 * *The Relationship Cure*, John Gottman, Gottman Institute
