@@ -27,7 +27,7 @@ When actually going through the process, go slowly and carefully. Reference back
 
 Signing up for a relationship (be it friendship, romantic relationship, etc) means promising to be [accountable](3.-Terminology#user-content-accountability) for the harm we cause (through our action or inaction) to the other person (whether we intended it or not).
 
-We often don't want to apologize for harm we didn't intend to cause, because that would mean we made a mistake, were careless, or acted selfishly. We don't want to admit it, because we'd be ashamed of they're right<sup>[1]</sup>. But think of the last time someone hurt you. Were they intending to? Probably not. But their intentions, just like our own, doesn't have much influence over the harm done, and defensiveness doesn't help anyone (in fact, it's quite [harmful](3.-Terminology#user-content-defensive-responses)). 
+We often don't want to apologize for harm we didn't intend to cause, because that would mean we made a mistake, were careless, or acted selfishly. We don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>. But think of the last time someone hurt you. Were they intending to hurt you? Probably not. But their intentions, just like our own, doesn't have much influence over the harm done, and defensiveness doesn't help anyone (in fact, it's quite [harmful](3.-Terminology#user-content-defensive-responses)). 
 
 We may try to tell ourselves that we wouldn't have been hurt if we were in their shoes. But even if that were true, what's significant to us, isn't necessarily what's significant to them, and we have no place telling others whether they should or shouldn't have been hurt by something.
 
