@@ -1,17 +1,15 @@
-To have a healthy relationship of any type (platonic, romantic, etc), [accountability] is critical. They won't last long if we don't take accountability for how we hurt each other, or don't do it in a healthy way.
+[Accountability] is critical is healthy relationships of any type (platonic, romantic, etc). They won't last long if we don't take accountability for how we hurt each other, or don't do it in a healthy way.
 
 Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research. It's meant to provide a blueprint for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but it helps make sure everyone wins and can know what to expect from each other. 
 
 ## How to read the guide
 
-First, just to avoid confusion, there's two key roles to note.
-
-### Roles
+First, just to avoid confusion, there's two key roles to note:
 
 * **Speaker:** Person who was hurt
 * **Listener:** Person who hurt the Speaker
 
-Keep these in mind as you explore the sections of the guide.
+Keep these in mind as you explore the guide.
 
 The first section, [Constraints], is a collection of things to _**definitely not do**_. These are common things that are likely to make things worse and hurt the other person more. In addition to helping us avoid these missteps, this section also gives both parties a list of things they can refer back to so they can more easily identity and describe things that hurt them.
 
@@ -27,7 +25,7 @@ When actually going through the process, go slowly and carefully. Reference back
 
 Signing up for a relationship (be it friendship, romantic relationship, etc) means promising to be [accountable] for the harm we cause (through our action or inaction) to the other person (whether we intended it or not).
 
-We often don't want to apologize for harm we didn't intend to cause, because that would mean we made a mistake, were careless, or acted selfishly. We don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>.
+We often don't want to apologize for harm we didn't intend to cause, because that would mean we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>.
 
 We may feel angry, but too often that anger is just an excuse to help us carry out a decision we already made. And if left uncontrolled, it will do more damage.
 
