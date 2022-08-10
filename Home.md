@@ -17,9 +17,9 @@ The first section, [Constraints], is a collection of things to _**definitely not
 
 The second section is the [Apologies] page, which is a step-by-step guide on how to give a sincere apology. This will tell the Listener how to have the best shot at forgiveness from the Speaker. But it also exists to help the Speaker identify what might be missing from an apology that they aren't feeling good about.
 
-Read through the [Constraints] page a few times, familiarize yourself with the terminology mentioned there and to take note of what not to do (and what to do instead). Then proceed to the [Apologies] page to get an idea of how to navigate the apology process and to mentally prepare.
+It's not a bad idea to read through the guide a few times before trying to deal with the conflict. There's a navigation menu on the side (or bottom if on mobile) to help you get around.
 
-There is also a section containing [extra tips] that can be used throughout the entire process that may come in handy during the conflict to help both people feel safe, react more constructively to their emotions, and get their individual needs met.
+There is also a section with [extra tips] that can be used throughout the entire process that may come in handy during the conflict to help both people feel safe, react more constructively to their emotions, and get their individual needs met.
 
 When actually going through the process, go slowly and carefully. Reference back to this guide regularly to make sure things are going well, and to identify when to correct course.
 
