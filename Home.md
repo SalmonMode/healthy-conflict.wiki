@@ -47,8 +47,8 @@ Click here to go to the [Constraints] page.
 * _The Relationship Cure_, John Gottman, Gottman Institute
 * _The Science of Trust_, John Gottman, Gottman Institute
 * _Anger: The Misunderstood Emotion_, Carol Tavris
-* \[1\]: [The Surprising—and Transformative—Truth About Defensiveness | Psychology Today](https://bit.ly/3A9t4xs)
-* \[2\]: [The Power of Apology | Psychology Today](https://bit.ly/3QAy4jR)
+* 1: [The Surprising—and Transformative—Truth About Defensiveness | Psychology Today](https://bit.ly/3A9t4xs)
+* 2: [The Power of Apology | Psychology Today](https://bit.ly/3QAy4jR)
 
 [1]: https://bit.ly/3A9t4xs
 [2]: https://bit.ly/3QAy4jR
