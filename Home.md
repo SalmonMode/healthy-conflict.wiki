@@ -45,4 +45,4 @@ Click here to go to the [Constraints](1.-Constraints) page.
 * *Anger: The Misunderstood Emotion*, Carol Tavris
 * Additional links provided throughout.
 
-[1]: https://www.psychologytoday.com/intl/blog/passion/202208/the-surprising-and-transformative-truth-about-defensiveness
+[1]: https://bit.ly/3A9t4xs
