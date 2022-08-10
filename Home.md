@@ -13,7 +13,7 @@ First, just to avoid confusion, there's two key roles to note.
 
 Keep these in mind as you explore the sections of the guide.
 
-The first section, [Constraints](1.-Constraints), is a collection of things to _**definitely not do**_. These are common things that are done which hurt any efforts to repair, and usually result in the other person being hurt even more. It can be helpful to have a list of things to point to so we can identify what behaviors are actually hurting us.
+The first section, [Constraints](1.-Constraints), is a collection of things to _**definitely not do**_. These are common things which hurt any efforts to repair, and usually result in the other person being hurt even more. It can be helpful to have a list of things to point to so we can identify what behaviors are actually hurting us.
 
 The second section is the [Apologies](2.-Apologies) page, which is a step-by-step guide on how to give a sincere apology. Go here to figure out what to say that'll give the Listener the best shot at forgiveness from the Speaker. This section exists to let the Listener know what they need to provide, and also helps the Speaker identify what might be missing from an apology that they aren't feeling good about.
 
@@ -25,13 +25,13 @@ When actually going through the process, go slowly and carefully. Reference back
 
 ### A special note for "Listeners"
 
-Signing up for a relationship (be it friendship, romantic relationship, etc) means promising to be [accountable](3.-Terminology#accountability) for whenever we harm (through our action or inaction) the other person (whether we intended it or not).
+Signing up for a relationship (be it friendship, romantic relationship, etc) means promising to be [accountable](3.-Terminology#user-content-accountability) for the harm we cause (through our action or inaction) to the other person (whether we intended it or not).
 
-It can feel "wrong" to apologize for harm we didn't intend to cause, because we don't want to believe we're bad people<sup>[1]</sup>. But intentions don't have much influence over the harm we do to others, and defensiveness doesn't help anyone (in fact, it's quite [harmful](3.-Terminology#defensive-responses)). 
+It can feel "wrong" to apologize for harm we didn't intend to cause, because we don't want to believe we're bad people<sup>[1]</sup>. But intentions don't have much influence over the harm we do to others, and defensiveness doesn't help anyone (in fact, it's quite [harmful](3.-Terminology#user-content-defensive-responses)). 
 
 We may try to tell ourselves that we wouldn't have been hurt if we were in their shoes. But even if that were true, what's significant to us, isn't necessarily what's significant to them, and we have no place telling others whether they should or shouldn't have been hurt by something.
 
-Even if we have a really good "[excuse](4.-Constraint-Explanations#no-explaining-excuses-or-defensiveness)", nothing of importance is lost when we take accountability for how we hurt a friend or a loved one (in fact, it usually brings us closer), but we stand to lose quite a lot if we don't. Embrace the guide and you can both come out on top. You may even find that the feeling of guilt just melts away afterwards.
+Even if we have a really good "[excuse](4.-Constraint-Explanations#user-content-no-explaining-excuses-or-defensiveness)", nothing of importance is lost when we take accountability for how we hurt a friend or a loved one (in fact, it usually brings us closer), but we stand to lose quite a lot if we don't. Embrace the guide and you can both come out on top. You may even find that the feeling of guilt just melts away afterwards.
 
 ### Get started
 
