@@ -27,24 +27,24 @@ When actually going through the process, go slowly and carefully. Reference back
 
 Signing up for a relationship (be it friendship, romantic relationship, etc) means promising to be [accountable] for the harm we cause (through our action or inaction) to the other person (whether we intended it or not).
 
-We often don't want to apologize for harm we didn't intend to cause, because that would mean we made a mistake, were careless, or acted selfishly. We don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>. But think of the last time someone hurt you. Were they intending to hurt you? Probably not. But their intentions, just like our own, doesn't have much influence over the harm done, and defensiveness doesn't help anyone (in fact, it's quite [harmful]).
+We often don't want to apologize for harm we didn't intend to cause, because that would mean we made a mistake, were careless, or acted selfishly. We don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>. But think of the last time someone hurt you. They probably weren't intending you hurt you. But their intentions, just like our own, doesn't have much influence over the harm done, and defensiveness doesn't help anyone (in fact, it's quite [harmful]).
 
 We may feel angry, but too often that anger is just an excuse to help us carry out a decision we already made. And if we let that anger dictate our behavior, we'd likely be doing damage where none is necessary.
 
 We may try to tell ourselves that we wouldn't have been hurt if we were in their shoes. But even if that were true, what's significant to us, isn't necessarily what's significant to them, and we have no place telling others whether they should or shouldn't have been hurt by something.
 
-It doesn't help anyone to try to justify our behavior. Nothing of importance is lost when we take accountability for how we hurt a friend or a loved one, and doing so is not only beneficial to the Speaker, but also the Listener<sup>[2]</sup>.
+It doesn't help anyone to try and justify our behavior. Nothing of importance is lost when we take accountability for how we hurt a friend or a loved one and doing so is not only beneficial to the Speaker, but also the Listener<sup>[2]</sup>.
 
-Even if we have a really good "[excuse]", nothing of importance is lost when we take accountability for how we hurt a friend or a loved one (in fact, it usually brings us closer), but we stand to lose quite a lot if we don't. Embrace the guide and you can both come out on top. You may even find that the feeling of guilt just melts away afterwards.
+Apologizing means being vulnerable, so it's likely there will be fear and anxiety. Leverage this guide so that you can know how to stay safe while giving an apology.  
 
 ### Get started
 
 Click here to go to the [Constraints] page.
 
 #### Sources:
-* *The Relationship Cure*, John Gottman, Gottman Institute
-* *The Science of Trust*, John Gottman, Gottman Institute
-* *Anger: The Misunderstood Emotion*, Carol Tavris
+* _The Relationship Cure_, John Gottman, Gottman Institute
+* _The Science of Trust_, John Gottman, Gottman Institute
+* _Anger: The Misunderstood Emotion_, Carol Tavris
 * Additional links provided throughout.
 
 [1]: https://bit.ly/3A9t4xs
