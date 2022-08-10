@@ -43,7 +43,7 @@ Apologizing means being vulnerable, so there'll likely be fear and anxiety. But 
 
 Click here to go to the [Constraints] page.
 
-#### Sources:
+**Sources:**
 * _The Relationship Cure_, John Gottman, Gottman Institute
 * _The Science of Trust_, John Gottman, Gottman Institute
 * _Anger: The Misunderstood Emotion_, Carol Tavris
