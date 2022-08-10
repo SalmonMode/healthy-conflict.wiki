@@ -1,6 +1,6 @@
-To have a healthy relationship of any type (platonic, romantic, etc), we need to be able to hold each other accountable. But that won't last long if we can't do it in a healthy way.
+To have a healthy relationship of any type (platonic, romantic, etc), accountability is critical. They won't last long if we don't take accountability for how we hurt each other, or don't do it in a healthy way.
 
-Much of the guide is lifted directly from the books mentioned below and is based around Gottman Institute research. It's meant to provide a blueprint for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but it helps make sure everyone wins and can know what to expect from each other. 
+Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research. It's meant to provide a blueprint for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but it helps make sure everyone wins and can know what to expect from each other. 
 
 ## How to read the guide
 
@@ -15,7 +15,7 @@ Keep these in mind as you explore the sections of the guide.
 
 The first section, [Constraints], is a collection of things to _**definitely not do**_. These are common things that are likely to make things worse and hurt the other person more. In addition to helping us avoid these missteps, this section also gives both parties a list of things they can refer back to so they can more easily identity and describe things that hurt them.
 
-The second section is the [Apologies] page, which is a step-by-step guide on how to give a sincere apology. This will tell the Listener how to have the best shot at forgiveness from the Speaker. But it also exists to help the Speaker identify what might be missing from an apology that they aren't feeling good about.
+The second section is the [Apologies] page, which is a step-by-step guide on how to give a sincere apology. This will tell the Listener how to have the best shot at forgiveness from the Speaker. But it also exists to help the Speaker identify what might be missing from an apology that feels insincere or lacking.
 
 It's not a bad idea to read through the guide a few times before trying to deal with the conflict. There's a navigation menu on the side (or bottom if on mobile) to help you get around.
 
