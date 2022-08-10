@@ -13,7 +13,7 @@ First, just to avoid confusion, there's two key roles to note.
 
 Keep these in mind as you explore the sections of the guide.
 
-The first section, [Constraints], is a collection of things to _**definitely not do**_. These are common things that are likely to make things worse and hurt the other person more. In addition to helping us avoid these missteps, this section also gives both parties a list of things they can refer back to so they can more easily identity and describe what's hurting them.
+The first section, [Constraints], is a collection of things to _**definitely not do**_. These are common things that are likely to make things worse and hurt the other person more. In addition to helping us avoid these missteps, this section also gives both parties a list of things they can refer back to so they can more easily identity and describe things that hurt them.
 
 The second section is the [Apologies] page, which is a step-by-step guide on how to give a sincere apology. This will tell the Listener how to have the best shot at forgiveness from the Speaker. But it also exists to help the Speaker identify what might be missing from an apology that they aren't feeling good about.
 
