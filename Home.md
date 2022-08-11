@@ -25,13 +25,13 @@ When actually going through the process, go slowly and carefully. Reference back
 
 We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>.
 
-But apologies are an important part of keeping any type of relationship intact. You might be thinking something like "But I didn't mean to hurt their feelings!" But impact matters more than intent. And having even the best of intentions doesn't mean we shouldn't apologize for how we hurt others. In fact, sincerely apologizing can demonstrate to the Speaker that our intentions were good from the start.
+We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (see moral disengagement).
 
-Or maybe you're thinking something like "But we talked about it and I explained what happened." But that's being defensive, which is the opposite of taking accountability, and is actually dismissive of the Speaker's feelings, and it probably made them feel worse.
+We can come up with all sorts of reasons to justify our actions. But really, what do we lose if we just apologize without making excuses for ourselves? Everybody has moral failures. It doesn't mean we're awful people. Taking ownership of them is how learn from them.
 
-Signing up for any type of relationship means an implied promise to be [accountable] for the harm we cause (through our action or inaction) to the other person (intentionally or not).
+Apologies are a critical part of keeping any type of relationship intact. The implied promise of [accountability] is what we sign up for.
 
-Apologizing usually comes with vulnerability, so there'll likely be fear and anxiety. But that's what we signed up for. Leverage this guide so that you can know how to stay safe while giving an apology, and you can also come out on top<sup>[2]</sup>.
+It can be distressing facing those moral failings. But you can leverage this guide to stay safe while giving an apology, and you can also come out on top<sup>[2]</sup>.
 
 ### Get started
 
