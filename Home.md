@@ -25,7 +25,7 @@ When actually going through the process, go slowly and carefully. Reference back
 
 We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>.
 
-Apologies are an important part of keeping any type of relationship intact. You might be thinking something like "But I didn't mean to hurt their feelings!" But impact matters more than intent. And having even the best of intentions doesn't mean we shouldn't apologize for how we hurt others. In fact, sincerely apologizing can demonstrate to the Speaker that our intentions were good from the start.
+But apologies are an important part of keeping any type of relationship intact. You might be thinking something like "But I didn't mean to hurt their feelings!" But impact matters more than intent. And having even the best of intentions doesn't mean we shouldn't apologize for how we hurt others. In fact, sincerely apologizing can demonstrate to the Speaker that our intentions were good from the start.
 
 Or maybe you're thinking something like "But we talked about it and I explained what happened." But that's being defensive, which is the opposite of taking accountability, and is actually dismissive of the Speaker's feelings, and it probably made them feel worse.
 
