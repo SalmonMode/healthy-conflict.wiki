@@ -1,6 +1,6 @@
 [Accountability] is critical is healthy relationships of any type (platonic, romantic, etc). They won't last long if we don't take accountability for how we hurt each other, or don't do it in a healthy way.
 
-Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research. It's meant to provide a blueprint for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but it helps make sure everyone wins and can know what to expect from each other. 
+Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research. It's meant to provide a blueprint for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but it provides the tools to manage conflict in a constructive way while letting both people know what they can expect from each other.
 
 ## How to read the guide
 
