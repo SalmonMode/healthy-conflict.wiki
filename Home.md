@@ -23,19 +23,15 @@ When actually going through the process, go slowly and carefully. Reference back
 
 ### A special note for "Listeners"
 
-Signing up for a relationship (be it friendship, romantic relationship, etc) means an implied promise to be [accountable] for the harm we cause (through our action or inaction) to the other person (intentionally or not).
+We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>.
 
-We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>. But refusing to take accountability only proves those fears right.
+Apologies are an important part of keeping any type of relationship intact. You might be thinking something like "But I didn't mean to hurt their feelings!" But impact matters more than intent. And having even the best of intentions doesn't mean we shouldn't apologize for how we hurt others. In fact, sincerely apologizing can demonstrate to the Speaker that our intentions were good from the start.
 
-We may feel angry, but too often that anger is just an excuse to help us carry out a decision we already made. And if left uncontrolled, it will do more damage.
+Or maybe you're thinking something like "But we talked about it and I explained what happened." But that's being defensive, which is the opposite of taking accountability, and is actually dismissive of the Speaker's feelings, and it probably made them feel worse.
 
-We may try to tell ourselves that we wouldn't have been hurt if we were in their shoes. But even if that were true, what's significant to us, isn't necessarily what's significant to them, and we have no place telling others whether they should've been hurt by something or not.
+Signing up for any type of relationship means an implied promise to be [accountable] for the harm we cause (through our action or inaction) to the other person (intentionally or not).
 
-But imagine if you were hurt by someone and they refused to take accountability, explaining away everything, pushing the blame onto you, or just avoiding you entirely. You'd probably be quite [hurt] by that, regardless of if they meant to hurt you or not.
-
-Impact is more important than intentions.
-
-Apologizing means being vulnerable, so there'll likely be fear and anxiety. But that's what we signed up for. Leverage this guide so that you can know how to stay safe while giving an apology, and you can also come out on top<sup>[2]</sup>.
+Apologizing usually comes with vulnerability, so there'll likely be fear and anxiety. But that's what we signed up for. Leverage this guide so that you can know how to stay safe while giving an apology, and you can also come out on top<sup>[2]</sup>.
 
 ### Get started
 
