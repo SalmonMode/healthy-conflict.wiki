@@ -23,7 +23,7 @@ When actually going through the process, go slowly and carefully. Reference back
 
 ### A special note for "Listeners"
 
-We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if they're right<sup>[1]</sup>.
+We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if the Speaker is right<sup>[1]</sup>.
 
 We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (see moral disengagement).
 
