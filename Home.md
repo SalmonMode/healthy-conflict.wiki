@@ -25,7 +25,7 @@ When actually going through the process, go slowly and carefully. Reference back
 
 We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if the Speaker is right<sup>[1]</sup>.
 
-We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (see moral disengagement).
+We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (_see [moral disengagement]_).
 
 We can come up with all sorts of reasons to justify our actions. But really, what do we lose if we just apologize without making excuses for ourselves? Everybody has moral failures. It doesn't mean we're awful people. Taking ownership of them is how learn from them.
 
@@ -52,3 +52,4 @@ Click here to go to the [Constraints] page.
 [accountable]: https://bit.ly/3BXoS58
 [accountability]: https://bit.ly/3BXoS58
 [hurt]: https://bit.ly/3PggNvc
+[moral disengagement]: https://bit.ly/3JOM6MO
