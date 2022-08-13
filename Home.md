@@ -31,7 +31,9 @@ We can come up with all sorts of reasons to justify our actions. But really, wha
 
 Apologies are a critical part of keeping any type of relationship intact. The promise of [accountability] is what we signed up for.
 
-It can be distressing facing what we see as moral failings. But you can leverage this guide to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[2]</sup>.
+It can be distressing facing what we see as moral failings. Apologies are often so difficult to give because it means being vulnerable by accepting the shame from hurting the other person and hoping they'll still accept us. The power balance is being restored.
+
+But you can leverage this guide to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[2]</sup>.
 
 ### Get started
 
