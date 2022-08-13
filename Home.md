@@ -27,7 +27,7 @@ We often don't want to apologize for harm we didn't intend to cause, because we 
 
 We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (_see [moral disengagement]_).
 
-We can come up with all sorts of reasons to justify our actions. But really, what do we lose if we just apologize without making excuses for ourselves? Everybody makes mistakes. It doesn't mean we're awful people. Taking ownership of them is how we learn from them.
+We can come up with all sorts of reasons to justify our actions (or lack thereof). But everybody makes mistakes. It doesn't mean we're awful people. Taking ownership of them is how we learn from them.
 
 Apologies are a critical part of keeping any type of relationship intact. The promise of [accountability] is what we signed up for.
 
