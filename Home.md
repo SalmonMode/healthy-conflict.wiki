@@ -21,7 +21,7 @@ There is also a section with [extra tips] that can be used throughout the entire
 
 When actually going through the process, go slowly and carefully. Reference back to this guide regularly to make sure things are going well, and to identify when to correct course.
 
-### A special note for "Listeners"
+## A special note for "Listeners"
 
 We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if the Speaker is right<sup>[1]</sup>.
 
