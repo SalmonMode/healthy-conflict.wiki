@@ -27,7 +27,7 @@ When actually going through the process, go slowly and carefully. Reference back
 
 For some reading this, it might take some convincing that an apology should be given.
 
-We can come up with all sorts of reasons to justify our actions (or lack thereof), blame the Speaker, make excuses for ourselves, minimize how bad it was, or deny even being involved. But in healthy relationships, people don't avoid accountability; they embrace it. They understand the other person was hurt, and that's enough for them because they signed up to be [accountable] as part of the relationship<sup>[1]</sup>.
+We can come up with all sorts of ways to justify our actions (or lack thereof), blame the Speaker, make excuses for ourselves, minimize how bad it was, or deny even being involved. But in healthy relationships, people don't avoid accountability; they embrace it. They understand the other person was hurt, and that's enough for them because they signed up to be [accountable] as part of the relationship<sup>[1]</sup>.
 
 We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if the Speaker is right<sup>[2]</sup>.
 
