@@ -2,6 +2,8 @@
 
 Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research. It's meant to provide a blueprint for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but it provides the tools to manage conflict in a constructive way while letting both people know what they can expect from each other.
 
+Keep in mind while reading, that the word "relationship" is used to refer to relationships of any type (i.e. platonic, romantic, familial, professional, et al.), not just romantic relationships. The same rules applies in all contexts.
+
 ## How to read the guide
 
 First, just to avoid confusion, there's two key roles to note:
@@ -23,15 +25,15 @@ When actually going through the process, go slowly and carefully. Reference back
 
 ## A special note for "Listeners"
 
+For some reading this, it might take some convincing that an apology should be given.
+
+We can come up with all sorts of reasons to justify our actions (or lack thereof). But in healthy relationships, people don't avoid accountability; they embrace it. They understand the other person was hurt, and that's enough for them. They understand it doesn't mean we're awful people if we make mistakes, and that taking ownership of them is how we learn from them. They understand that apologies are a critical part of keeping any type of relationship intact, and the promise of [accountability] is what we signed up for.
+
 We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if the Speaker is right<sup>[1]</sup>.
 
 We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (_see [moral disengagement]_).
 
-We can come up with all sorts of reasons to justify our actions (or lack thereof). But everybody makes mistakes. It doesn't mean we're awful people. Taking ownership of them is how we learn from them.
-
-Apologies are a critical part of keeping any type of relationship intact. The promise of [accountability] is what we signed up for.
-
-It can be distressing facing what we see as moral failings. Apologies are often so difficult to give because it means being vulnerable by accepting the shame from hurting the other person and hoping they'll still accept us. The power balance is being restored.
+So should the apology be given? Always.
 
 But you can leverage this guide to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[2]</sup>.
 
