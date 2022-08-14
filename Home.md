@@ -2,7 +2,7 @@
 
 Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research. It's meant to provide a blueprint for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but it provides the tools to manage conflict in a constructive way while letting both people know what they can expect from each other.
 
-Keep in mind while reading, that the word "relationship" is used to refer to relationships of any type (i.e. platonic, romantic, familial, professional, et al.), not just romantic relationships. The same rules applies in all contexts.
+Keep in mind while reading, that the word "relationship" is used to refer to relationships of any type (i.e., platonic, romantic, familial, professional, et al.), and not just romantic relationships. The same rules apply in all contexts.
 
 ## How to read the guide
 
