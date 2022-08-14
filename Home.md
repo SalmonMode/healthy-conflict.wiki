@@ -27,15 +27,15 @@ When actually going through the process, go slowly and carefully. Reference back
 
 For some reading this, it might take some convincing that an apology should be given.
 
-We can come up with all sorts of reasons to justify our actions (or lack thereof). But in healthy relationships, people don't avoid accountability; they embrace it. They understand the other person was hurt, and that's enough for them because they signed up to be [accountable] as part of the relationship.
+We can come up with all sorts of reasons to justify our actions (or lack thereof), blame the Speaker, make excuses for ourselves, minimize how bad it was, or deny even being involved. But in healthy relationships, people don't avoid accountability; they embrace it. They understand the other person was hurt, and that's enough for them because they signed up to be [accountable] as part of the relationship<sup>[1]</sup>.
 
-We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if the Speaker is right<sup>[1]</sup>.
+We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if the Speaker is right<sup>[2]</sup>.
 
 We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (_see [moral disengagement]_).
 
 So should the apology be given? Usually, yes. Should you at least take accountability? Always.
 
-But you can leverage this guide to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[2]</sup>.
+But you can leverage this guide to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[3]</sup>.
 
 ### Get started
 
@@ -45,11 +45,13 @@ Click here to go to the [Constraints] page.
 * _The Relationship Cure_, John Gottman, Gottman Institute
 * _The Science of Trust_, John Gottman, Gottman Institute
 * _Anger: The Misunderstood Emotion_, Carol Tavris
-* 1: [The Surprising—and Transformative—Truth About Defensiveness | Psychology Today](https://bit.ly/3A9t4xs)
-* 2: [The Power of Apology | Psychology Today](https://bit.ly/3QAy4jR)
+* 1: [When and How to Apologize: An Attachment Theory Perspective | Psychology Today](https://bit.ly/3PhZ5rm)
+* 2: [The Surprising—and Transformative—Truth About Defensiveness | Psychology Today](https://bit.ly/3A9t4xs)
+* 3: [The Power of Apology | Psychology Today](https://bit.ly/3QAy4jR)
 
-[1]: https://bit.ly/3A9t4xs
-[2]: https://bit.ly/3QAy4jR
+[1]: https://bit.ly/3PhZ5rm
+[2]: https://bit.ly/3A9t4xs
+[3]: https://bit.ly/3QAy4jR
 [apologies]: https://bit.ly/3P9zAIB
 [constraints]: https://bit.ly/3QhNj1m
 [extra tips]: https://bit.ly/3Qdk53D
