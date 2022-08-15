@@ -29,13 +29,13 @@ For some reading this, it might take some convincing that an apology should be g
 
 It's important to first note that if you were sent here, it's because the person who sent you _highly_ values their relationship with you. They know these mistakes don't define you, and they don't see you as a failure. They want to keep their relationship with you, but they've been hurt by a regrettable incident. They just need you to take accountability and apologize for how what you did or didn't do affected them. They need it to know that you care, don't want to hurt them, and will hold space for them.
 
-We can come up with all sorts of ways to justify our actions (or lack thereof), blame the Speaker, make excuses for ourselves, minimize how bad it was, misrepresent and misremember what happened, ignoring critical information, or deny even being involved. But in healthy relationships, people don't avoid accountability; they embrace it. They understand the other person was hurt, and that's enough for them because they signed up to be [accountable] as part of the relationship<sup>[1]</sup>.
+We can come up with all sorts of ways to justify our actions (or lack thereof), blame the Speaker, make excuses for ourselves, minimize how bad it was, misrepresent and misremember what happened, ignoring critical information, or deny even being involved<sup>[1]</sup>. But in healthy relationships, people don't avoid accountability; they embrace it. They understand the other person was hurt, and that's enough for them because they signed up to be [accountable] as part of the relationship<sup>[2]</sup>.
 
-We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if the Speaker is right<sup>[2]</sup>.
+We often don't want to apologize for harm we didn't intend to cause, because we fear we made a mistake, were careless, or acted selfishly. We usually don't want to admit it, because we'd be ashamed if the Speaker is right<sup>[3]</sup>.
 
 We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (_see [moral disengagement]_).
 
-It can be scary taking that accountability. But you can leverage this guide to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[3]</sup>.
+It can be scary taking that accountability. But you can leverage this guide to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[4]</sup>.
 
 ### Get started
 
@@ -45,13 +45,16 @@ Click here to go to the [Constraints] page.
 * _The Relationship Cure_, John Gottman, Gottman Institute
 * _The Science of Trust_, John Gottman, Gottman Institute
 * _Anger: The Misunderstood Emotion_, Carol Tavris
-* 1: [When and How to Apologize: An Attachment Theory Perspective | Psychology Today](https://bit.ly/3PhZ5rm)
-* 2: [The Surprising—and Transformative—Truth About Defensiveness | Psychology Today](https://bit.ly/3A9t4xs)
-* 3: [The Power of Apology | Psychology Today](https://bit.ly/3QAy4jR)
+https://www.sciencedaily.com/releases/2020/12/201201103610.htm
+* 1: [Why people become defensive and how to address it | ScienceDaily](https://bit.ly/3AnosUz)
+* 2: [When and How to Apologize: An Attachment Theory Perspective | Psychology Today](https://bit.ly/3PhZ5rm)
+* 3: [The Surprising—and Transformative—Truth About Defensiveness | Psychology Today](https://bit.ly/3A9t4xs)
+* 4: [The Power of Apology | Psychology Today](https://bit.ly/3QAy4jR)
 
-[1]: https://bit.ly/3PhZ5rm
-[2]: https://bit.ly/3A9t4xs
-[3]: https://bit.ly/3QAy4jR
+[1]: https://bit.ly/3AnosUz
+[2]: https://bit.ly/3PhZ5rm
+[3]: https://bit.ly/3A9t4xs
+[4]: https://bit.ly/3QAy4jR
 [apologies]: https://bit.ly/3P9zAIB
 [constraints]: https://bit.ly/3QhNj1m
 [extra tips]: https://bit.ly/3Qdk53D
