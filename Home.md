@@ -35,9 +35,9 @@ We often don't want to apologize for harm we didn't intend to cause, because we 
 
 We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (_see [moral disengagement]_).
 
-So should the apology be given? Usually, yes. Should you at least take accountability? Always.
+Try to take a moment and imagine you're wrong, if even for a moment. What would you lose from apologizing? What would you gain? 
 
-But you can leverage this guide to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[3]</sup>.
+It can be scary taking that accountability. But you can leverage this guide to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[3]</sup>.
 
 ### Get started
 
