@@ -27,7 +27,7 @@ When actually going through the process, go slowly and carefully. Reference back
 
 For some reading this, it might take some convincing that an apology should be given.
 
-It's important to first note that if you were sent here, it's because the person who sent you _highly_ values their relationship with you. They know these mistakes don't define you, and they don't see you as a failure. They want to keep their relationship with you, but they've been hurt by a regrettable incident. They just need you to take accountability and apologize for how what you did or didn't do affected them. They need it to know that you care, don't want to hurt them, and will hold space for them.
+It's important to first note that if you were sent here, it's because the person who sent you _highly_ values their relationship with you. They know these mistakes don't define you, and they don't see you as a failure. They want to keep their relationship with you, but they've been hurt by a regrettable incident. They just need you to take accountability and apologize for how what you did or didn't do affected them. They need it to know that you actually understand how they were hurt by you, that guy don't want to hurt them, and will hold space for them.
 
 We can come up with all sorts of ways to justify our actions (or lack thereof), blame the Speaker, make excuses for ourselves, minimize how bad it was, misrepresent and misremember what happened, ignoring critical information, or deny even being involved<sup>[1]</sup>. But in healthy relationships, people don't avoid accountability; they embrace it. They understand the other person was hurt, and that's enough for them because they signed up to be [accountable] as part of the relationship<sup>[2]</sup>.
 
