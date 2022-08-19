@@ -37,7 +37,7 @@ We may try to hide from these feelings of shame with anger, avoidance, or defens
 
 Or maybe it's that you're afraid the Speaker won't take accountability for their part of things. But you're apology shouldn't be contingent on theirs, you shouldn't try to manipulate them into sharing the blame. If they've read this guide, they'll likely take accountability for their part, but treat it as a separate incident (because it is) and bring it up another time.
 
-It can be scary taking that accountability. But you can leverage this guide to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[4]</sup>.
+It can be scary taking that accountability. But this guide contains guidelines for how _both_ people should behave, so you can leverage it to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[4]</sup>.
 
 ### Get started
 
