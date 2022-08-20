@@ -1,6 +1,6 @@
-[Accountability] can be a scary word. But relationships of any type (platonic, romantic, et al) won't last long if we don't take accountability for how we hurt each other and don't do it in a healthy way.
+[Accountability] can be a scary word. But relationships of any type won't last long if we don't take accountability for how we hurt each other and don't do it in a healthy way.
 
-Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research and practices. It's meant to provide a blueprint for how to handle conflict in as healthy a way as possible. Following this guide may seem robotic, or even excessive, but it provides the tools to manage conflict in a constructive way while letting both people know what they can expect from each other.
+Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research and practices. It's meant to provide a blueprint for how to handle conflict in a safe and healthy way for both parties. Following this guide may seem robotic, or even excessive, but it provides the tools to manage conflict in a constructive way while letting both people know what they can expect from each other.
 
 Keep in mind while reading, that the word "relationship" is used to refer to relationships of any type (i.e., platonic, romantic, familial, professional, et al.), and not just romantic relationships. The same rules apply in all contexts.
 
@@ -13,7 +13,7 @@ First, just to avoid confusion, there's two key roles to note:
 
 Keep these in mind as you explore the guide.
 
-The first section, [Constraints], is a collection of things to _**definitely not do**_. These are common things that are likely to make things worse and hurt the other person more. In addition to helping us avoid these missteps, this section also gives both parties a list of things they can refer back to so they can more easily identity and describe things that hurt them.
+The first section, [Constraints], is mostly a collection of things to _**definitely not do**_. These are common behaviors that are likely to make things worse and hurt the other person more. In addition to helping us avoid these missteps, this section also gives both parties a list of things they can refer back to so they can more easily understand what is hurting them and why by putting it into words.
 
 The second section is the [Apologies] page, which is a step-by-step guide on how to give a sincere apology. This will tell the Listener how to have the best shot at forgiveness from the Speaker. But it also exists to help the Speaker identify what might be missing from an apology that feels insincere or lacking.
 
