@@ -33,7 +33,9 @@ When actually going through the process, go slowly and carefully. Reference back
 
 For some reading this, it might take some convincing that an apology should be given.
 
-It's important to first note that if you were sent here, it's because the person who sent you likely _highly_ values their relationship with you. They know these mistakes don't define you, and they don't see you as a failure. They just need you to take accountability and apologize for how what you did or didn't do affected them. They need it to know that you actually understand how they were hurt by you, that you don't want to hurt them, and will hold space for their needs. And they need to know you're willing to do the work necessary to fix the damage done. At the very least, they don't want any more harm done from either side.
+It's important to first note that if you were sent here, it's because the person who sent you likely _highly_ values their relationship with you. But they were hurt by something you did or didn't do, regardless of your intentions.
+
+The urge to think "I didn't do anything wrong," or "but _they_ pissed _me_ off," can be very strong.
 
 We can come up with all sorts of ways to justify our actions (or lack thereof), blame the Speaker, make excuses for ourselves, minimize how bad it was, misrepresent and misremember what happened, ignoring critical information, or deny even being involved<sup>[1]</sup>. But in healthy relationships, people don't avoid accountability; they embrace it. They understand the other person was hurt, and that's enough for them because they signed up to be [accountable] as part of the relationship<sup>[2]</sup>.
 
@@ -41,7 +43,7 @@ We often don't want to apologize for harm we didn't intend to cause, because we 
 
 We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (_see [moral disengagement]_).
 
-Or maybe it's that you're afraid the Speaker won't take accountability for their part of things. But you're apology shouldn't be contingent on theirs, and you shouldn't try to manipulate them into sharing the blame. If they've read this guide, they'll likely take accountability for their part, but treat it as a separate incident (because it is) and bring it up another time.
+There may also be fears the Speaker won't take accountability for their part of things. But trying to share the blame or make an apology contingent on the other person apologizing is manipulative, and defeats the point. You're apologizing for violating your own values, and what they did is a separate incident, even if it happened in the same conversation.
 
 It can be scary taking that accountability. But this guide contains guidelines for how _both_ people should behave, so you can leverage it to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[4]</sup>.
 
