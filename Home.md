@@ -1,6 +1,10 @@
 [Accountability] can be a scary word. But relationships of any type won't last long if we don't take accountability for how we hurt each other and don't do it in a healthy way.
 
-Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research and practices. It's meant to provide a blueprint for how to handle conflict in a safe and healthy way for both parties. Following this guide may seem robotic, or even excessive, but it provides the tools to manage conflict in a constructive way while letting both people know what they can expect from each other.
+Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research and practices. Everything else comes from other research papers and articles by clinical psychologists. 
+
+It's meant to serve as a recipe for both parties so they can know how to handle things so they can not just avoid making things worse, but come out better on the other side.
+
+What's inside may feel wrong or even excessive. Parts may even feel uncomfortable to read. But this is what healthy conflict looks like. In many ways, that discomfort is the point.
 
 Keep in mind while reading, that the word "relationship" is used throughout the guide to refer to relationships of any type (i.e., platonic, romantic, familial, professional, et al.), and not just romantic relationships. The same rules apply in all types of relationships.
 
