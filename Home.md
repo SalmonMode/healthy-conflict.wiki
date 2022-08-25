@@ -21,7 +21,7 @@ The guide can either be read straight through, or by hopping around. The navigat
 
 The first section, [Constraints], is mostly a collection of things to _**not do**_. These are common behaviors that are likely to make things worse and hurt the other person more. It also serves to help someone understand what might be hurting them by putting it into words.
 
-The second section is the [Apologies] page, which is a step-by-step guide on how to give a sincere apology. This will tell the Listener how to have the best shot at forgiveness from the Speaker. But it also exists to help the Speaker identify what might be missing from an apology that feels insincere or lacking.
+After that, the [Apologies] page is a step-by-step guide on how to give a sincere apology. This will tell the Listener how to have the best shot at forgiveness from the Speaker. But it also exists to help the Speaker identify what might be missing from an apology that feels insincere or lacking.
 
 It's not a bad idea to read through the guide a few times before trying to deal with the conflict. There's a navigation menu on the side (or bottom if on mobile) to help you get around.
 
