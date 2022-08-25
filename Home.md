@@ -35,7 +35,7 @@ For some reading this, it might take some convincing that an apology should be g
 
 It's important to first note that if you were sent here, it's because the person who sent you likely _highly_ values their relationship with you. But they were hurt by something you did or didn't do, regardless of your intentions.
 
-The urge to think "I didn't do anything wrong," or "but _they_ pissed _me_ off," can be very strong.
+The urge to think "I didn't do anything wrong," "this is just a misunderstanding", or "but _they_ pissed _me_ off," can be very strong.
 
 We can come up with all sorts of ways to justify our actions (or lack thereof), blame the Speaker, make excuses for ourselves, minimize how bad it was, misrepresent and misremember what happened, ignoring critical information, or deny even being involved<sup>[1]</sup>. But in healthy relationships, people don't avoid accountability; they embrace it. They understand the other person was hurt, and that's enough for them because they signed up to be [accountable] as part of the relationship<sup>[2]</sup>.
 
