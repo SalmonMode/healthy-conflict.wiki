@@ -4,7 +4,7 @@ Much of the guide is lifted directly from the books mentioned below and is large
 
 It's meant to serve as a recipe for both parties so they can know how to handle things so they can not just avoid making things worse, but come out better on the other side.
 
-What's inside may feel wrong or even excessive. Parts may even feel uncomfortable to read. But this is what healthy conflict looks like. In many ways, that discomfort is the point.
+What's inside may feel wrong or even excessive. Parts may even feel uncomfortable just to read. But this is what healthy conflict looks like. In many ways, that discomfort is the point.
 
 Keep in mind while reading, that the word "relationship" is used throughout the guide to refer to relationships of any type (i.e., platonic, romantic, familial, professional, et al.), and not just romantic relationships. The same rules apply in all types of relationships.
 
