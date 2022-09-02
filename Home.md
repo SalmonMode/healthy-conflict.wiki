@@ -1,8 +1,8 @@
-[Accountability] can be a terrifying word for some, but relationships don't last long without it.
+[Accountability] can be a terrifying word for some, but relationships don't last long without it. None of us wants to hurt another, but handling when that happens can be incredibly difficult.
+
+This guide is meant to serve as a recipe for both parties so they can know how to handle things to get the best outcome.
 
 Everything here is research-backed, pulling from sources like the Gottman Institute, and sources are provided throughout.
-
-It's meant to serve as a recipe for both parties so they can know how to handle things so they can not just avoid making things worse, but come out better on the other side.
 
 What's inside may feel wrong or even excessive. Parts may even feel uncomfortable just to read. But this is what healthy conflict looks like, and the constraints are what destructive conflict looks like.
 
