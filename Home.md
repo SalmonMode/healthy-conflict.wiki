@@ -1,6 +1,6 @@
-[Accountability] can be a scary word. But relationships of any type won't last long if we don't take accountability for how we hurt each other and don't do it in a healthy way.
+[Accountability] can be a terrifying word for some, but relationships don't last long without it.
 
-Much of the guide is lifted directly from the books mentioned below and is largely based around Gottman Institute research and practices. Everything else comes from other research papers and articles by clinical psychologists. 
+Everything here is research-backed, pulling from sources like the Gottman Institute, and sources are provided throughout.
 
 It's meant to serve as a recipe for both parties so they can know how to handle things so they can not just avoid making things worse, but come out better on the other side.
 
