@@ -31,9 +31,13 @@ When actually going through the process, go slowly and carefully. Reference back
 
 ## A special note for "Listeners"
 
-For some reading this, it might take some convincing that an apology should be given.
+Apologizing is not necessary to have healthy conflict. What *is* necessary, however, is taking accountability without the behaviors mentioned on the [Constraints] page. Doing so is described with the first 3 steps on the [Apologies] page.
 
-It's important to first note that if you were sent here, it's because the person who sent you likely _highly_ values their relationship with you. But they were hurt by something you did or didn't do, regardless of your intentions.
+Taking accountability is not admitting fault, nor does it mean agreeing with the Speaker's narrative. It simply means stating you had a choice in how you behaved, how you chose to behave didn't meet the Speaker's needs, and how you chose to behave resulted in the way the Speaker felt.
+
+If you're close with the Speaker, you can empathize with them, take accountability and still but apologize without feeling guilty of you didn't violate your own values. And doing so, even though you aren't apologizing, can still result in a positive outcome for everyone.
+
+So when should you actually apologize? When you've violated your own values, whether you intended to or not.
 
 The urge to think "I didn't do anything wrong," "this is just a misunderstanding", or "but _they_ pissed _me_ off," can be very strong.
 
