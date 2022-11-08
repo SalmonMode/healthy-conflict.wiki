@@ -37,7 +37,7 @@ Taking accountability is not admitting fault, nor does it mean agreeing with the
 
 If you're close with the Speaker, you can empathize with them, take accountability and still but apologize without feeling guilty of you didn't violate your own values. And doing so, even though you aren't apologizing, can still result in a positive outcome for everyone.
 
-So when should you actually apologize? When you've violated your own values, whether you intended to or not.
+So when should you actually apologize? When you've violated your own values, whether you intended to or not. And keep in mind, if we value our relationships with other, it means we value how our behavior impacts them as well.
 
 The urge to think "I didn't do anything wrong," "this is just a misunderstanding", or "but _they_ pissed _me_ off," can be very strong.
 
