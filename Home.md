@@ -35,7 +35,7 @@ Apologizing is not necessary to have healthy conflict. What *is* necessary, howe
 
 Taking accountability is not admitting fault, nor does it mean agreeing with the Speaker's narrative. It simply means stating you had a choice in how you behaved, how you chose to behave didn't meet the Speaker's needs, and how you chose to behave resulted in the way the Speaker felt.
 
-If you're close with the Speaker, you can empathize with them, take accountability and still but apologize without feeling guilty of you didn't violate your own values. And doing so, even though you aren't apologizing, can still result in a positive outcome for everyone.
+If you're close with the Speaker, you can empathize with them, take accountability and still not apologize without feeling guilty if you didn't violate your own values. And doing so, even though you aren't apologizing, can still result in a positive outcome for everyone.
 
 So when should you actually apologize? When you've violated your own values, whether you intended to or not. And keep in mind, if we value our relationships with other, it means we value how our behavior impacts them as well. That's why if you don't apologize it can tell the other person you don't value them or care about how your behavior impacts them.
 
