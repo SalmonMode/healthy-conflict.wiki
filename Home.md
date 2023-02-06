@@ -1,4 +1,4 @@
-[Accountability] can be a terrifying word for some, but relationships don't last long without it. None of us wants to hurt another, but handling when that happens can be incredibly difficult.
+[Accountability] can be a terrifying word for some, but relationships don't last long without it. None of us wants to hurt another, but handling when that happens can be incredibly uncomfortable.
 
 This guide is meant to serve as a recipe for both parties so they can know how to handle things to get the best outcome.
 
