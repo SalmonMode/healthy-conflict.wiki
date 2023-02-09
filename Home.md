@@ -31,11 +31,13 @@ When actually going through the process, go slowly and carefully. Reference back
 
 ## A special note for "Listeners"
 
-Apologizing is not necessary to have healthy conflict. What *is* necessary, however, is taking accountability without the behaviors mentioned on the [Constraints] page. Doing so is described with the first 3 steps on the [Apologies] page.
+Apologizing is not always necessary to resolve conflict in a healthy way. What *is* necessary, however, is taking accountability without the behaviors mentioned on the [Constraints] page. Doing so is described on the [Apologies] page.
 
-Taking accountability is not admitting fault, nor does it mean agreeing with the Speaker's narrative. It simply means stating you had a choice in how you behaved, how you chose to behave didn't meet the Speaker's needs, and how you chose to behave resulted in the way the Speaker felt.
+Taking accountability is not admitting fault, nor does it mean agreeing with the Speaker's narrative. It simply means taking ownership of the fact that you had a choice in how you behaved and taking ownership of the impact your choice of behavior had on the other person.
 
-If you're close with the Speaker, you can empathize with them, take accountability and still not apologize without feeling guilty if you didn't violate your own values. And doing so, even though you aren't apologizing, can still result in a positive outcome for everyone.
+Denying this is to deny the Speaker's reality, and even if you don't apologize, acknowledging the Speaker's reality in your own words goes a very long way to helping them feel heard.
+
+You can empathize with the Speaker, take accountability and still not apologize without feeling guilty if you didn't violate your own values. In some cases, a positive outcome can still be possible for everyone in doing so.
 
 So when should you actually apologize? When you've violated your own values, whether you intended to or not. And keep in mind, if we value our relationships with other, it means we value how our behavior impacts them as well. That's why if you don't apologize it can tell the other person you don't value them or care about how your behavior impacts them.
 
