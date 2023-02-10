@@ -17,11 +17,11 @@ Just to avoid confusion, there's two key roles to note:
 
 Keep these in mind as you explore the guide.
 
-The guide can either be read straight through, or by hopping around. The navigation drop downs provide a birds eye view that you can use to dive into areas of interest.
+The guide can either be read straight through, or by hopping around. The navigation dropdowns provide a bird's eye view that you can use to dive into areas of interest.
 
-The first section, [Constraints], is mostly a collection of things to _**not do**_. These are common behaviors that are likely to make things worse and hurt the other person more. It also serves to help someone understand what might be hurting them by putting it into words.
+The [Apologies] page is a step-by-step guide on how to give a sincere apology, or at the very least, how to take accountability. This will tell the Listener how to have the best shot at forgiveness from the Speaker. But it also exists to help the Speaker identify what might be missing from an apology that feels insincere or lacking.
 
-After that, the [Apologies] page is a step-by-step guide on how to give a sincere apology. This will tell the Listener how to have the best shot at forgiveness from the Speaker. But it also exists to help the Speaker identify what might be missing from an apology that feels insincere or lacking.
+The [Constraints] page is mostly a collection of things to _**not do**_. These are common problematic behaviors that are likely to make things worse and hurt the other person more. It also serves to help someone understand what might be hurting them by putting it into words.
 
 It's not a bad idea to read through the guide a few times before trying to deal with the conflict. There's a navigation menu on the side (or bottom if on mobile) to help you get around.
 
@@ -49,13 +49,13 @@ We often don't want to apologize for harm we didn't intend to cause, because we 
 
 We may try to hide from these feelings of shame with anger, avoidance, or defensiveness. But all we're doing is damaging our relationships, hurting others, and preventing ourselves from doing the necessary work in order to grow as people (_see [moral disengagement]_).
 
-There may also be fears the Speaker won't take accountability for their part of things. But trying to share the blame or make an apology contingent on the other person apologizing is manipulative, and defeats the point. You're apologizing for violating your own values, and what they did is a separate incident, even if it happened in the same conversation.
+There may also be fears the Speaker won't take accountability for their part of things. But trying to share the blame or make an apology contingent on the other person apologizing is manipulative and defeats the point. You're apologizing for violating your own values, and what they did is a separate incident, even if it happened in the same conversation.
 
 It can be scary taking that accountability. But this guide contains guidelines for how _both_ people should behave, so you can leverage it to stay as safe as one can while giving an apology. You may even find that you feel better after giving it<sup>[4]</sup>.
 
 ### Get started
 
-Click here to go to the [Constraints] page.
+Click here to go to the [Apologies] page to dive right in.
 
 **Sources:**
 * _The Relationship Cure_, John Gottman, Gottman Institute
