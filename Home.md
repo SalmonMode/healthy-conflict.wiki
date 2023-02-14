@@ -21,7 +21,7 @@ The guide can either be read straight through, or by hopping around. The navigat
 
 The [Apologies] page is a step-by-step guide on how to give a sincere apology, or at the very least, how to take accountability. This will tell the Listener how to have the best shot at forgiveness from the Speaker. But it also exists to help the Speaker identify what might be missing from an apology that feels insincere or lacking.
 
-The [Constraints] page is mostly a collection of things to _**not do**_. These are common problematic behaviors that are likely to make things worse and hurt the other person more. It also serves to help someone understand what might be hurting them by putting it into words.
+The [Constraints] page is mostly a collection of things to _**not do**_. These are common, problematic behaviors that violate the boundaries most people have and are likely to make things worse and hurt the other person more. It also serves to help someone understand what might be hurting them by putting it into words.
 
 It's not a bad idea to read through the guide a few times before trying to deal with the conflict. There's a navigation menu on the side (or bottom if on mobile) to help you get around.
 
