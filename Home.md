@@ -4,18 +4,18 @@ This guide is meant to serve as a recipe for both parties so they can know how t
 
 Everything here is research-backed, pulling from sources like the Gottman Institute, and sources are provided throughout.
 
-What's inside may feel wrong or even excessive. Parts may even feel uncomfortable just to read. But this is what healthy conflict looks like, and the constraints are what destructive conflict looks like.
+What's inside may seem wrong or even excessive to some. Parts may even feel uncomfortable just to read. But this is what healthy conflict looks like, and the constraints are what destructive, often hurtful conflict looks like.
 
 Keep in mind while reading, that the word "relationship" is used throughout the guide to refer to relationships of any type (i.e., platonic, romantic, familial, professional, et al.), and not just romantic relationships. The same rules apply in all types of relationships.
 
 ## How to read the guide
 
-Just to avoid confusion, there's two key roles to note:
+To avoid confusion, there's two key roles to note:
 
 * **Speaker:** Person who was hurt
 * **Listener:** Person who hurt the Speaker
 
-Keep these in mind as you explore the guide.
+Keep these in mind as you explore.
 
 The guide can either be read straight through, or by hopping around. The navigation dropdowns provide a bird's eye view that you can use to dive into areas of interest.
 
